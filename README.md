@@ -1,6 +1,6 @@
-🤖 Telegram AI Agent using n8n
+# 🤖 Telegram Voice AI Agent using n8n
 
-This project is an AI-powered Telegram bot built using n8n, OpenAI, and LangChain agent tools.
+This project is a **Telegram Voice AI Agent** built using **n8n, OpenAI (GPT + Whisper), and LangChain agent tools**.
 It can respond to user text, convert voice messages to text, use memory, and even perform live internet searches using LangSearch.
 
 🚀 Features :
